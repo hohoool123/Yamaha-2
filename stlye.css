@@ -1,0 +1,66 @@
+@import url('https://fronts.googleapis.com/css2?family=oswad:wght@200..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+body{
+    font-family: 'Oswald', sans-serif;
+}
+
+.bagian_brand{
+    text-align: center;
+
+}
+
+/*Daftar motor*/
+.bagian_display_motor{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+
+.wadah_data_motor{
+   max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.motor{
+    width: 300px;
+    background-color: rgb(255,255, 255);
+    border-radius: 20px;
+    margin:5px 5px;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0  rgba(126, 126, 126, 0.2), 0 6px 20px 0 rgba(133,133, 133, 0.19);
+}
+
+.text_nama_motor{
+    font-size: 24px;
+
+}
+
+.text_harga_motor{
+    font-size: 18px;
+    color: red;
+
+}
+
+.tombol_beli{  
+    display: flex;
+    margin: top 20px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    background-color:#172965;
+    padding: 10px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+}
